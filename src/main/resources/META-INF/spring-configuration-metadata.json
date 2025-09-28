@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "pgmq.client",
+      "type": "com.trungtmnguyen.pgmq.spring.properties.PgmqProperties",
+      "sourceType": "com.trungtmnguyen.pgmq.spring.properties.PgmqProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "pgmq.client.auto-create-extension",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.trungtmnguyen.pgmq.spring.properties.PgmqProperties"
+    },
+    {
+      "name": "pgmq.client.delay-in-seconds",
+      "type": "java.lang.Integer",
+      "sourceType": "com.trungtmnguyen.pgmq.spring.properties.PgmqProperties",
+      "defaultValue": 0
+    },
+    {
+      "name": "pgmq.client.visibility-timeout-in-seconds",
+      "type": "java.lang.Integer",
+      "sourceType": "com.trungtmnguyen.pgmq.spring.properties.PgmqProperties",
+      "defaultValue": 60
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
